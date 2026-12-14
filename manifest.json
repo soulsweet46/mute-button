@@ -1,0 +1,14 @@
+{
+    "package_name": "Mute Button",
+    "id": "com.example.mute_button",
+    "title": "Mute Button",
+    "version": "0.1.0",
+    "description": "One big button that mutes the selected track; press again to unmute.",
+    "categories": ["Control"],
+    "sdk_version": "3.1.2",
+    "min_luna_version": "3.1.2",
+    "engines": ["luna"],
+    "html": "index.html",
+    "target": "browser",
+    "unload_on_close": true
+}
